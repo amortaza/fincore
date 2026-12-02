@@ -1,0 +1,17 @@
+{
+  "name": "timenodes",
+  "version": "1.0.0",
+  "description": "Console app that re-runs main.js whenever a JavaScript file changes",
+  "type": "module",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js",
+    "ui": "node ui/server.js",
+    "build": "node ui/build.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
